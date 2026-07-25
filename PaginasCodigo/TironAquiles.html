@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CAMBIAR: Título de la pestaña en el navegador -->
+    <title>Equipo 01 - Tirón de Aquiles | Gestión en Fisioterapia</title>
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <!-- NAVBAR / HEADER -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <span class="brand-school">Barnard</span>
+            <span class="brand-separator">|</span>
+            <span class="brand-subject">Administración y Gestión de los servicios de salud</span>
+        </div>
+        <nav class="nav-links">
+            <!-- BOTÓN DE INICIO: Regresa al Index.html -->
+            <a href="Index.html" class="nav-btn">Inicio</a>
+            <a href="recursos.html" class="nav-btn">Recursos</a>
+        </nav>
+    </header>
+
+    <!-- ENCABEZADO DEL EQUIPO -->
+    <section class="team-page-header">
+        <div class="team-header-container">
+            <!-- CAMBIAR: Nombre del equipo -->
+            <h1>Equipo Tirón de Aquiles</h1>
+            <!-- CAMBIAR: Título del proyecto si es diferente para otros equipos -->
+            <p class="team-project-title">Creación e Implementación de un Servicio Hospitalario de Fisioterapia desde Cero.</p>
+        </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL (INSTRUCCIONES) -->
+    <main class="main-content">
+        
+        <!-- SEMANA 1 -->
+        <div class="week-card cerrada">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 1 <span class="week-dates">(Del 25 de Julio al 1 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Diseñar los fundamentos organizacionales, el modelo financiero de arranque y la arquitectura tecnológica inicial para la apertura de un Servicio Hospitalario de Fisioterapia, garantizando la viabilidad económica y el cumplimiento de la normativa mexicana.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[3.1, 3.1.1, 3.1.2, 3.1.3, 3.1.4] Definición Filosófica y Cadena de Valor:</strong>
+                            <ul>
+                                <li>Redactar la Misión, Visión y Valores del servicio.</li>
+                                <li>Identificar y caracterizar a los "clientes" del servicio (diferenciando entre paciente ambulatorio, paciente hospitalizado en piso/UCI y médico interconsultante).</li>
+                                <li>Mapear el proceso global de atención desde que el paciente solicita la consulta/interconsulta hasta el alta funcional (producto final).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[3.3, 4.5] Modelo de Desarrollo Empresarial Hospitalario:</strong>
+                            <ul>
+                                <li>Definir el concepto del servicio (indicar si será un departamento dentro de un hospital privado o un área de un hospital público de 2° o 3er nivel).</li>
+                                <li>Justificar la propuesta de valor del servicio frente a otras ofertas del mercado.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[3.2.1, 3.2.2, 4.2] Análisis Económico y Financiero de Arranque:</strong>
+                            <ul>
+                                <li>Desglosar la estimación de costos fijos (renta, servicios, sueldos base) y costos variables (mantenimiento, insumos por paciente).</li>
+                                <li>Establecer el precio de venta por sesión o costo de atención hospitalaria.</li>
+                                <li>Calcular el Punto de Equilibrio y estimar el Retorno de Inversión (ROI) a 12 y 24 meses.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[4.1, 4.3] Selección Tecnológica y Logística de Equipamiento:</strong>
+                            <ul>
+                                <li>Clasificar el equipamiento inicial en dos categorías: Tecnología Básica (electroterapia, ultrasonido, mecanoterapia) y Tecnología Avanzada (láser de alta potencia, biofeedback, robótica/Ondas de choque).</li>
+                                <li>Diseñar la cadena logística de adquisición y recepción de los equipos médicos.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[4.4] Estandarización de Datos de Salud:</strong>
+                            <ul>
+                                <li>Diseñar el formato estandarizado de la nota de valoración e historia clínica fisioterapéutica conforme a la normativa de salud.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Tecnología Biomédica:</strong> Consultar las Guías de Evaluación de Tecnologías para la Salud (ETES / HTA) del CENETEC (México) para verificar qué equipos están validados clínicamente antes de proponerlos.</li>
+                        <li><strong>Para Normativa e Infraestructura:</strong> Revisar la NOM-016-SSA3-2012 (características mínimas de infraestructura y equipamiento en hospitales) y la NOM-004-SSA3-2012 (Expediente Clínico) para no inventar formatos fuera de la ley.</li>
+                        <li><strong>Para el Análisis Financiero:</strong> Investigar la fórmula del Punto de Equilibrio.</li>
+                        <li><strong>Para Mapeo de Procesos:</strong> Buscar ejemplos de Diagramas de Flujo de Atención (Flujogramas SIPOC o SOP) aplicados a servicios de salud para graficar el paso a paso del paciente.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable semanal 1 (Documento PDF)</h4>
+                    <ul class="task-list">
+                        <li><strong>Portada Oficial:</strong> Nombre del proyecto, integrantes y fecha.</li>
+                        <li><strong>Sección I - Identidad Organizacional:</strong> Misión, Visión, Fines, Caracterización de Clientes y Diagrama de Flujo del Proceso de Atención.</li>
+                        <li><strong>Sección II - Matriz Tecnológica:</strong> Tabla con las columnas: Nombre del Equipo | Categoría (Básica/Avanzada) | Utilidad Clínica | Cantidad | Costo Estimado | Proveedor.</li>
+                        <li><strong>Sección III - Corrida Financiera de Arranque:</strong> Tabla de costos fijos y variables, cálculo matemático del Punto de Equilibrio y proyección del ROI.</li>
+                        <li><strong>Sección IV - Plantilla de Registro Clínico:</strong> Formato maquetado de la nota inicial conforme a la NOM-004.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEMANA 2 -->
+        <div class="week-card">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 2 <span class="week-dates">(Del 1 de Agosto al 8 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Determinar la plantilla de personal necesaria mediante fórmulas de cálculo en salud, estructurar la organización del trabajo por turnos y presupuestar los recursos materiales e insumos de consumo mensual.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[5.1, 5.2] Provisión, Selección y Dotación de Personal:</strong>
+                            <ul>
+                                <li>Elaborar los Profesiogramas (perfiles de puesto) para el Jefe de Servicio, Fisioterapeutas Operativos y Personal de Recepción/Apoyo.</li>
+                                <li>Definir los requisitos de contratación (título, cédula, certificaciones necesarias).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[5.3, 5.5] Metodologías de Trabajo y Organización Laboral:</strong>
+                            <ul>
+                                <li>Asignar funciones y cargas de trabajo por áreas (ejemplo: área de mecanoterapia, electroterapia, atención en cama de hospitalización/UCI).</li>
+                                <li>Diseñar la malla horaria semanal para cubrir los turnos matutino, vespertino y fines de semana.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[5.4] Cálculo de Plantilla de Personal y Tiempo de Salud:</strong>
+                            <ul>
+                                <li>Aplicar la fórmula matemática para calcular el número de fisioterapeutas necesarios en función del número de camas hospitalarias o del promedio de consultas diarias estimadas (considerando sesiones de 45 minutos).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[5.6] Cálculo de Recursos Materiales e Insumos:</strong>
+                            <ul>
+                                <li>Construir la tabla de insumos de consumo recurrente proyectada a 1 mes (geles conductores, electrodos autoadhesivos, sábanas desechables, desinfectantes de nivel hospitalario, cintas kinesiológicas).</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Cálculo de Personal:</strong> Investigar los manuales de cálculo de personal de salud del IMSS, ISSSTE o Secretaría de Salud. La fórmula base a aplicar es:<br> <em>Fisioterapeutas necesarios = (Demanda anual de pacientes X tiempo promedio por terapia) / Jornada anual efectiva por terapeuta (hrs)</em></li>
+                        <li><strong>Para Perfiles de Puesto:</strong> Buscar modelos de "Profesiogramas Hospitalarios para Fisioterapia" para identificar funciones administrativas vs. funciones asistenciales directas.</li>
+                        <li><strong>Para Gestión de Insumos:</strong> Buscar los conceptos de "Stock Mínimo", "Stock Máximo" y "Punto de Reorden" para explicar cómo evitarán que el servicio se quede sin material a mitad de mes.</li>
+                        <li><strong>Para la Malla Horaria:</strong> Consultar la Ley Federal del Trabajo en México respecto a las jornadas (diurna de 8 hrs, nocturna de 7 hrs) y los descansos obligatorios para diseñar un calendario legalmente válido.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 2 (Documento PDF + Excel)</h4>
+                    <ul class="task-list">
+                        <li><strong>Sección I - Profesiogramas:</strong> Fichas de descripción de puesto para cada jerarquía del área.</li>
+                        <li><strong>Sección II - Memoria del Cálculo de Personal:</strong> Documentación paso a paso de la fórmula matemática utilizada con los datos simulados de demanda hospitalaria.</li>
+                        <li><strong>Sección III - Malla Horaria y Cuadrante de Turnos:</strong> Matriz visual que muestre la cobertura del servicio los 7 días de la semana.</li>
+                        <li><strong>Sección IV - Presupuesto de Insumos (Excel/Tabla):</strong> Desglose con: Insumo | Unidad de Medida | Cantidad Mensual | Costo Unitario | Costo Total.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEMANA 3 -->
+        <div class="week-card">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 3 <span class="week-dates">(Del 8 de Agosto al 15 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Implementar herramientas de control de calidad, diseñar sistemas de supervisión del desempeño laboral y establecer protocolos de auditoría interna para la mejora continua del servicio.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[6.1, 6.3] Técnicas de Control y Tablero de Mando:</strong>
+                            <ul>
+                                <li>Diseñar un Tablero de Control (Dashboard de KPIs) con 4 indicadores clave del servicio: 1 de Estructura, 1 de Proceso, 1 de Resultado y 1 de Satisfacción del Cliente.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[6.2, 6.4, 6.6] Supervisión y Evaluación del Desempeño Laboral:</strong>
+                            <ul>
+                                <li>Crear una Cédula/Lista de Cotejo de Supervisión Diaria para evaluar el desempeño clínico del fisioterapeuta (puntualidad, apego al tratamiento, trato al paciente, llenado de notas).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[6.5] Control de Recursos Materiales:</strong>
+                            <ul>
+                                <li>Diseñar el procedimiento de control de almacén: vales de salida de material, bitácoras de uso e inventarios semanales.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[3.2.3] Sistema de Auditoría Interna:</strong>
+                            <ul>
+                                <li>Redactar el procedimiento para realizar auditorías mensuales aleatorias a los expedientes clínicos del servicio para detectar omisiones o errores de registro.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Indicadores de Calidad:</strong> Investigar los criterios del sistema INDICAS (Sistema Integral de Calidad en Salud de México) o las recomendaciones de la CONAMED para construir indicadores de salud.</li>
+                        <li><strong>Para Supervisión del Desempeño:</strong> Buscar modelos de "Cédulas de Evaluación 360°" o "Checklists de Competencias Laborales en Salud" para inspirar la rúbrica de supervisión.</li>
+                        <li><strong>Para Control de Inventarios:</strong> Consultar el método PEPS (Primeras Entradas, Primeras Salidas) y la metodología de ordenamiento 5S aplicados a centrales de insumos hospitalarios.</li>
+                        <li><strong>Para la Auditoría de Expedientes:</strong> Revisar la guía de auditoría de expediente clínico de la Secretaría de Salud para crear una lista de comprobación de cumplimiento normativo.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 3 (Documento PDF)</h4>
+                    <ul class="task-list">
+                        <li><strong>Sección I - Tablero de Control de KPIs:</strong> Tabla detallada con: Nombre del Indicador | Fórmula de Cálculo | Meta Esperada (%) | Frecuencia de Medición | Responsable.</li>
+                        <li><strong>Sección II - Instrumento de Supervisión Laboral:</strong> Cédula/Checklist en formato de evaluación puntuable para calificar al personal.</li>
+                        <li><strong>Sección III - Protocolo de Gestión de Almacén:</strong> Procedimiento de control de inventarios con los formatos impresos de vales y bitácoras.</li>
+                        <li><strong>Sección IV - Plan de Auditoría Interna:</strong> Guía metodológica para auditar expedientes y plan de acción ante hallazgos de incumplimiento.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEMANA 4 -->
+        <div class="week-card">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 4 <span class="week-dates">(Del 15 de Agosto al 22 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Consolidar la función directiva del servicio mediante la estandarización de procedimientos clínicos, la prevención de riesgos laborales y legales, y la estructuración del área académica hospitalaria.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[7.1, 7.2, 7.3, 7.4, 7.5] Función Directiva, Liderazgo y Resolución de Conflictos:</strong>
+                            <ul>
+                                <li>Definir el estilo de dirección a emplear y redactar un Protocolo de Resolución de Conflictos paso a paso para atender faltas administrativas, ausentismo o problemas grupales.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.1] Guías de Manejo Diagnóstico y Terapéutico:</strong>
+                            <ul>
+                                <li>Diseñar una Guía de Práctica Clínica (GPC) de Fisioterapia simplificada para la patología con mayor demanda esperada en el servicio (ej. Lumbalgia Mecánica, Ictus o Reemplazo Articular).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.2, 8.3] Promoción de la Salud y Riesgos Ocupacionales:</strong>
+                            <ul>
+                                <li>Elaborar el Plan de Salud Ocupacional para el Fisioterapeuta, enfocado en la prevención de riesgos ergonómicos (cargas), biológicos (infecciones) y psicosociales (burnout).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.4, 8.5, 8.6, 8.7] Área Académica, Acreditación y Matriz Legal:</strong>
+                            <ul>
+                                <li>Diseñar el Plan Anual de Educación Continua (capacitaciones) para el personal.</li>
+                                <li>Elaborar una Matriz de Prevención de Riesgos Legal y Penal, estableciendo las medidas obligatorias para evitar demandas por negligencia, impericia o imprudencia.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para la Guía Clínica:</strong> Consultar las Guías de Práctica Clínica del CENETEC en el área de Rehabilitación para entender la estructura de un algoritmo de tratamiento basado en evidencia.</li>
+                        <li><strong>Para Riesgos Ocupacionales:</strong> Investigar la NOM-035-STPS-2018 (Factores de riesgo psicosocial) y la NOM-087-SEMARNAT-SSA1-2002 (Manejo de RPBI) para integrar las obligaciones legales del patrono.</li>
+                        <li><strong>Para Aspectos Legales:</strong> Buscar las definiciones jurídicas de Negligencia, Impericia, Imprudencia e Inobservancia de Reglamentos aplicadas a las profesiones de la salud en México.</li>
+                        <li><strong>Para Acreditación Hospitalaria:</strong> Buscar el Modelo del Consejo de Salubridad General (CSG) para la Certificación de Hospitales, específicamente los estándares de Seguridad del Paciente (MISP).</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable semanal 4 (Documento PDF)</h4>
+                    <ul class="task-list">
+                        <li><strong>Sección I - Manual de Liderazgo y Manejo de Conflictos:</strong> Procedimiento de mediación y sanciones administrativas.</li>
+                        <li><strong>Sección II - Guía de Manejo Terapéutico Estandarizada:</strong> Documento clínico con: Definición | Criterios de Diagnóstico Fisioterapéutico | Algoritmo de Tratamiento | Criterios de Alta.</li>
+                        <li><strong>Sección III - Manual de Bioseguridad y Salud Ocupacional:</strong> Medidas preventivas contra riesgos ergonómicos y biológicos para el equipo de trabajo.</li>
+                        <li><strong>Sección IV - Matriz de Blindaje Legal y Plan de Educación Continua:</strong> Tabla de riesgos de demanda + Calendario anual de cursos de actualización para los empleados.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN DE BOTONES PDF (DESCARGAS) -->
+        <div class="pdf-actions">
+            <!-- CAMBIAR: En el atributo href="" debes poner la ruta de tu archivo PDF. Por ejemplo: "../PDFs/Formato1.pdf" -->
+            <!-- CAMBIAR: El texto del botón para que diga lo que el alumno va a descargar -->
+            <a href="../PDFs/tiron de Aquiles.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf">Descargar Documento en PDF</a>
+        </div> <!-- ¡Aquí estaba el div de cierre que faltaba! -->
+    </main>
+
+    <!-- FOOTER (Idéntico al Index) -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Barnard</h4>
+                <p class="small-text">Licenciatura en Fisioterapia</p>
+                <p class="small-text">Formando líderes en salud física y gestión institucional.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Asignatura</h4>
+                <p class="small-text">Administración y Gestión de Servicios de Salud</p>
+                <p class="small-text">Noveno Cuatrimestre</p>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <p class="small-text">¿Dudas con tu proyecto? Consulta en horario de clase o pregunta a traves del grupo de Whats App</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Escuela Barnard - Portal Académico de Fisioterapia</p>
+        </div>
+    </footer>
+
+    <script src="Script.js"></script>
+</body>
+</html>

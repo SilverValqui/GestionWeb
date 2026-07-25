@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barnard | Recursos del Curso</title>
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <!-- NAVBAR / HEADER -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <span class="brand-school">Barnard</span>
+            <span class="brand-separator">|</span>
+            <span class="brand-subject">Administración y Gestión de los servicios de salud</span>
+        </div>
+        <nav class="nav-links">
+            <a href="Index.html" class="nav-btn">Inicio</a>
+            <button class="nav-btn" onclick="openModal('modal-objetivo')">Objetivo</button>
+            <button class="nav-btn" onclick="openModal('modal-manifiesto')">Manifiesto</button>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL DE RECURSOS -->
+    <main class="main-content">
+        <h2 class="section-title">Biblioteca de Recursos</h2>
+        <p class="section-subtitle">Consulta la documentación, formatos y material de apoyo para el desarrollo de tus proyectos.</p>
+
+        <!-- NUEVA SECCIÓN: GRID DE RECURSOS -->
+        <section class="recursos-grid">
+            
+            <!-- Columna Izquierda: Textos y Botones -->
+            <div class="recursos-text">
+                <h3>Recursos del proyecto final</h3>
+                
+                <div class="recursos-buttons">
+                    <!-- Recuerda poner la ruta de tus PDFs en el atributo href="#" -->
+                    <a href="../PDFs/ESPECIFICACIONES DEL PITCH Y BROCHURE FINAL.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf">Pitch Y Brochure para el examen</a>
+                    <a href="../PDFs/RÚBRICA DE EVALUACIÓN SEMANAL.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf">Rúbrica de Evaluación Semanal</a>
+                    <a href="../PDFs/temario.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf">Temario</a>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Imagen preparada -->
+            <div class="recursos-image">
+                <!-- COMENTARIO: Aquí colocarás la ruta de tu imagen cuando esté lista -->
+                <img src="../Img/pdf.png" alt="Recursos de evaluación" class="img-placeholder">
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Barnard</h4>
+                <p>Licenciatura en Fisioterapia</p>
+                <p class="small-text">Formando líderes en salud física y gestión institucional.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Asignatura</h4>
+                <p>Administración y Gestión de Servicios de Salud</p>
+                <p class="small-text">Cuatrimestre en Curso</p>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <p class="small-text">¿Dudas con tu proyecto? Consulta en horario de clase o envía tus avances vía plataforma.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Escuela Barnard - Portal Académico de Fisioterapia</p>
+        </div>
+    </footer>
+
+    <!-- MODALES -->
+    <div id="modal-objetivo" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal-objetivo')">&times;</span>
+            <h2>Objetivo del Curso</h2>
+            <hr class="modal-divider">
+            <p>Desarrollar competencias directivas, de planificación y administración en los estudiantes de fisioterapia para liderar proyectos clínicos, optimizar recursos y transformar la atención médica integral.</p>
+        </div>
+    </div>
+
+    <div id="modal-manifiesto" class="modal">
+        <div class="modal-content modal-large">
+            <span class="close-btn" onclick="closeModal('modal-manifiesto')">&times;</span>
+            <h2>Manifiesto Docente</h2>
+            <hr class="modal-divider">
+            <p>Como fisioterapeuta, tu vocación nació del deseo de sanar, de mover, de devolver la independencia a una persona. Pero hoy debes saber algo fundamental: las mejores manos del mundo no pueden salvar a un paciente si el sistema a su alrededor está roto.</p>
+            <p>La gestión y la administración no son papeles, números fríos o burocracia. La gestión es la herramienta que te da el poder de:</p>
+            <ul class="manifesto-list">
+                <li>Crear el servicio con el que siempre has soñado trabajar.</li>
+                <li>Evitar que un paciente espere 3 meses por una atención que necesita hoy.</li>
+                <li>Garantizar que tu equipo trabaje con insumos dignos, seguros y de calidad.</li>
+                <li>Proteger jurídicamente tu esfuerzo y el de tus colegas.</li>
+            </ul>
+            <p>Este proyecto no se trata de "cumplir con una tarea para pasar la materia". Se trata de un reto a tu propia capacidad. Queremos que te quites la etiqueta de "solo soy un estudiante" y te pongas la camiseta de un Director de Salud.</p>
+            <p>Van a surgir dudas, habrá momentos de frustración y sentirás que el reto es enorme. De eso se trata. Queremos que vayas más allá de los límites que tú mismo te has impuesto, que investigues como un experto, que argumentes como un directivo y que descubras de lo que realmente eres capaz cuando decides no conformarte con lo básico.</p>
+        </div>
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+</html>

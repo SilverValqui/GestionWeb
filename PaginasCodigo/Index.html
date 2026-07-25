@@ -1,0 +1,174 @@
+
+
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barnard | Gestión en Fisioterapia</title>
+    <!-- Enlace actualizado para que coincida con tu carpeta -->
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <!-- NAVBAR / HEADER -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <span class="brand-school">Barnard</span>
+            <span class="brand-separator">|</span>
+            <span class="brand-subject">Administración y Gestión de los servicios de salud</span>
+        </div>
+        <nav class="nav-links">
+            <button class="nav-btn" onclick="openModal('modal-objetivo')">Objetivo</button>
+            <button class="nav-btn" onclick="openModal('modal-manifiesto')">Manifiesto</button>
+            <!-- 3. Enlace modificado para ir a otra página -->
+            <a href="recursos.html" class="nav-btn">Recursos</a>
+        </nav>
+    </header>
+
+    <!-- BLOQUE DE ENFOQUE (HERO SECTION) -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <!-- Columna Izquierda: Texto -->
+            <div class="hero-text">
+                <span class="hero-badge">Manifiesto del Curso</span>
+                <h1 class="hero-title">Más allá de las manos: El poder de hacer que las cosas sucedan</h1>
+                <div class="hero-subtitles">
+                    <!-- 4. Frases en cursiva y sin emojis -->
+                    <p class="subtitle-item highlight"><em>Un gran fisioterapeuta cambia la vida de un paciente a la vez.</em></p>
+                    <p class="subtitle-item highlight"><em>Un gran fisioterapeuta que sabe gestionar, cambia la vida de miles de personas para siempre.</em></p>
+                </div>
+            </div>
+            
+            <!-- Columna Derecha: Tarjeta destacada estilo Zoom Blog -->
+            <div class="hero-card">
+                <!-- 5. COMENTARIO: Aquí va la ruta de tu imagen -->
+                <img src="../Img/Manos.jpg" alt="Gestión en Fisioterapia" class="hero-card-img">
+                <div class="hero-card-body">
+                    <span class="tag">Proyecto Final</span>
+                    <h3>Gestión de Servicios de Salud</h3>
+                    <p>Accede al panel de tu equipo para revisar avances, entregables y casos clínicos del cuatrimestre.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORGANIZACIÓN MODULAR (EQUIPOS) -->
+    <main class="main-content">
+        <h2 class="section-title">Equipos de Trabajo</h2>
+        <p class="section-subtitle">Selecciona tu equipo para consultar los avances y requerimientos del proyecto.</p>
+
+        <div class="teams-grid">
+            <!-- Equipo 1 -->
+            <a href="TironAquiles.html" class="team-card">
+                <div class="card-img-wrapper">
+                    <!-- 5. COMENTARIO: Aquí va la ruta de tu imagen -->
+                    <img src="../Img/TironAquiles.png" alt="Tirón de Aquiles">
+                </div>
+                <div class="card-info">
+                    <span class="team-number">Equipo 01</span>
+                    <h3>Tirón de Aquiles</h3>
+                </div>
+            </a>
+
+            <!-- Equipo 2 -->
+            <a href="MioActiva.html" class="team-card">
+                <div class="card-img-wrapper">
+                    <!-- 5. COMENTARIO: Aquí va la ruta de tu imagen -->
+                    <img src="../Img/MioActiva.png" alt="MioActiva">
+                </div>
+                <div class="card-info">
+                    <span class="team-number">Equipo 02</span>
+                    <h3>MioActiva</h3>
+                </div>
+            </a>
+
+            <!-- Equipo 3 -->
+            <a href="NeuronasMovimiento.html" class="team-card">
+                <div class="card-img-wrapper">
+                    <!-- 5. COMENTARIO: Aquí va la ruta de tu imagen -->
+                    <img src="../Img/NeuronasMovimiento.png" alt="Neuronas en Movimiento">
+                </div>
+                <div class="card-info">
+                    <span class="team-number">Equipo 03</span>
+                    <h3>Neuronas en Movimiento</h3>
+                </div>
+            </a>
+
+            <!-- Equipo 4 -->
+            <a href="FisioRider.html" class="team-card">
+                <div class="card-img-wrapper">
+                    <!-- 5. COMENTARIO: Aquí va la ruta de tu imagen -->
+                    <img src="../Img/FisioRiders.png" alt="FisioRiders">
+                </div>
+                <div class="card-info">
+                    <span class="team-number">Equipo 04</span>
+                    <h3>FisioRiders</h3>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <!-- FOOTER RECOMENDADO -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Barnard</h4>
+                <p class="small-text">Licenciatura en Fisioterapia</p>
+                <p class="small-text">Formando líderes en salud física y gestión institucional.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Asignatura</h4>
+                <p class="small-text">Administración y Gestión de Servicios de Salud</p>
+                <p class="small-text">Noveno Cuatrimestre</p>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <p class="small-text">¿Dudas con tu proyecto? Consulta en horario de clase o pregunta a traves del grupo de Whats App</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Escuela Barnard - Portal Académico de Fisioterapia</p>
+        </div>
+    </footer>
+
+    <!-- MODAL DE OBJETIVO -->
+    <div id="modal-objetivo" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal-objetivo')">&times;</span>
+            <h2>Objetivo del Curso</h2>
+            <hr class="modal-divider">
+            <p>Desarrollar competencias directivas, de planificación y administración en los estudiantes de fisioterapia para liderar proyectos clínicos, optimizar recursos y transformar la atención médica integral.</p>
+        </div>
+    </div>
+
+    <!-- MODAL DE MANIFIESTO -->
+    <div id="modal-manifiesto" class="modal">
+        <!-- 1. Clase "modal-large" añadida para hacerlo más grande -->
+        <div class="modal-content modal-large">
+            <span class="close-btn" onclick="closeModal('modal-manifiesto')">&times;</span>
+            <h2>Manifiesto Docente</h2>
+            <hr class="modal-divider">
+            
+            <!-- 2. Texto modificado e integrado con la lista -->
+            <p>Como fisioterapeuta, tu vocación nació del deseo de sanar, de mover, de devolver la independencia a una persona. Pero hoy debes saber algo fundamental: las mejores manos del mundo no pueden salvar a un paciente si el sistema a su alrededor está roto.</p>
+            
+            <p>La gestión y la administración no son papeles, números fríos o burocracia. La gestión es la herramienta que te da el poder de:</p>
+            
+            <ul class="manifesto-list">
+                <li>Crear el servicio con el que siempre has soñado trabajar.</li>
+                <li>Evitar que un paciente espere 3 meses por una atención que necesita hoy.</li>
+                <li>Garantizar que tu equipo trabaje con insumos dignos, seguros y de calidad.</li>
+                <li>Proteger jurídicamente tu esfuerzo y el de tus colegas.</li>
+            </ul>
+
+            <p>Este proyecto no se trata de "cumplir con una tarea para pasar la materia". Se trata de un reto a tu propia capacidad. Queremos que te quites la etiqueta de "solo soy un estudiante" y te pongas la camiseta de un Director de Salud.</p>
+            
+            <p>Van a surgir dudas, habrá momentos de frustración y sentirás que el reto es enorme. De eso se trata. Queremos que vayas más allá de los límites que tú mismo te has impuesto, que investigues como un experto, que argumentes como un directivo y que descubras de lo que realmente eres capaz cuando decides no conformarte con lo básico.</p>
+        </div>
+    </div>
+
+    <!-- Enlace actualizado para que coincida con tu carpeta -->
+    <script src="Script.js"></script>
+</body>
+</html>

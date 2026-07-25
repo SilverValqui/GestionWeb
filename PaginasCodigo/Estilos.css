@@ -1,0 +1,665 @@
+:root {
+    --naranja-vibrante: #FF6B35; /* 5% - Botones clave, alertas, badges */
+    --azul-marino: #004E64;      /* 30% - Navbar, Hero, Títulos, Footer */
+    --verde-menta: #25A18E;      /* 15% - Bordes, separadores, enlaces */
+    --blanco-neutro: #F7F9F9;    /* 50% - Fondo general y cajas */
+    --blanco-puro: #FFFFFF;
+    --texto-oscuro: #1C2D37;
+    --sombra-suave: 0 4px 15px rgba(0, 0, 0, 0.08);
+    --sombra-hover: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--blanco-neutro);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   NAVBAR (HEADER)
+   ========================================================================== */
+.navbar {
+    background-color: var(--azul-marino);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--blanco-puro);
+}
+
+.brand-school {
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+}
+
+.brand-separator {
+    color: var(--verde-menta);
+    font-weight: 300;
+    font-size: 1.4rem;
+}
+
+.brand-subject {
+    font-size: 0.95rem;
+    color: var(--blanco-neutro);
+    opacity: 0.9;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-btn {
+    background: transparent;
+    border: none;
+    color: var(--blanco-puro);
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: rgba(37, 161, 142, 0.2);
+    color: var(--verde-menta);
+}
+
+/* ==========================================================================
+   HERO SECTION (BLOQUE DE ENFOQUE)
+   ========================================================================== */
+.hero-section {
+    background-color: var(--azul-marino);
+    color: var(--blanco-puro);
+    padding: 4rem 5% 5rem 5%;
+    border-bottom: 4px solid var(--verde-menta);
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.hero-badge {
+    background-color: var(--naranja-vibrante);
+    color: var(--blanco-puro);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.hero-title {
+    font-size: 2.3rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: var(--blanco-puro);
+}
+
+.hero-subtitles {
+    border-left: 3px solid var(--verde-menta);
+    padding-left: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.subtitle-item {
+    font-size: 1rem;
+    color: #d1e3e8;
+}
+
+.subtitle-item.highlight {
+    font-weight: 600;
+    color: var(--blanco-puro);
+}
+
+.hero-card {
+    background: var(--blanco-puro);
+    color: var(--texto-oscuro);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra-suave);
+}
+
+.hero-card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.hero-card-body {
+    padding: 1.5rem;
+}
+
+.hero-card-body .tag {
+    color: var(--verde-menta);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.hero-card-body h3 {
+    color: var(--azul-marino);
+    margin: 0.5rem 0;
+}
+
+.hero-card-body p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* ==========================================================================
+   GRID DE EQUIPOS
+   ========================================================================== */
+.main-content {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 5%;
+}
+
+.section-title {
+    color: var(--azul-marino);
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2.5rem;
+}
+
+.teams-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.team-card {
+    background: var(--blanco-puro);
+    border-radius: 10px;
+    text-decoration: none;
+    color: inherit;
+    overflow: hidden;
+    border: 1px solid #e1e8e8;
+    box-shadow: var(--sombra-suave);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.team-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: var(--sombra-hover);
+    border-color: var(--verde-menta);
+}
+
+.card-img-wrapper {
+    width: 100%;
+    height: 160px;
+    overflow: hidden;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover .card-img-wrapper img {
+    transform: scale(1.05);
+}
+
+.card-info {
+    padding: 1.2rem;
+    text-align: center;
+}
+
+.team-number {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--verde-menta);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-info h3 {
+    color: var(--azul-marino);
+    font-size: 1.1rem;
+    margin-top: 0.2rem;
+}
+
+/* ==========================================================================
+   NUEVO: PÁGINA DE RECURSOS (GRID Y BOTONES ROJOS PDF)
+   ========================================================================== */
+.recursos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Mitad para botones, mitad para imagen */
+    gap: 4rem;
+    align-items: center;
+    margin-top: 2rem;
+    background: var(--blanco-puro);
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: var(--sombra-suave);
+}
+
+.recursos-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.recursos-text h3 {
+    color: var(--azul-marino);
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid var(--verde-menta);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.recursos-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.btn-pdf {
+    background-color: #D32F2F; /* Rojo clásico e intuitivo para PDFs */
+    color: var(--blanco-puro);
+    padding: 1rem 1.5rem;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(211, 47, 47, 0.2);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-pdf:hover {
+    background-color: #B71C1C; /* Rojo más oscuro al hacer hover */
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(211, 47, 47, 0.3);
+    border-color: #FFCDD2; /* Un toque sutil al borde para resaltar */
+}
+
+.recursos-image {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra-hover);
+}
+
+.img-placeholder {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    background-color: #e1e8e8; /* Fondo por si la imagen tarda en cargar */
+    min-height: 250px;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.main-footer {
+    background-color: var(--azul-marino);
+    color: var(--blanco-puro);
+    margin-top: 5rem;
+    padding-top: 3rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5% 2rem 5%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-col h4{
+    color: var(--verde-menta);
+    margin-bottom: 0.8rem;
+}
+
+.small-text {
+    font-size: 0.85rem;
+    color: #b0c4de;
+    margin-top: 0.4rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.85rem;
+    color: #8aa4b6;
+}
+
+/* ==========================================================================
+   VENTANAS MODALES (JAVASCRIPT)
+   ========================================================================== */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 2000; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0, 0, 0, 0.6); 
+    backdrop-filter: blur(3px);
+}
+
+.modal-content {
+    background-color: var(--blanco-puro);
+    margin: 12% auto; 
+    padding: 2rem;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: var(--sombra-hover);
+    position: relative;
+    animation: fadeIn 0.3s ease;
+}
+
+/* --- CLASES NUEVAS PARA EL MANIFIESTO --- */
+.modal-large {
+    max-width: 850px;
+}
+
+.manifesto-list {
+    margin: 1rem 0 1rem 1.5rem;
+    color: var(--texto-oscuro);
+}
+
+.manifesto-list li {
+    margin-bottom: 0.5rem;
+}
+/* ---------------------------------------- */
+
+.close-btn {
+    position: absolute;
+    right: 1.2rem;
+    top: 0.8rem;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #888;
+}
+
+.close-btn:hover { color: var(--naranja-vibrante); }
+
+.modal-divider {
+    border: none;
+    height: 2px;
+    background-color: var(--verde-menta);
+    margin: 0.8rem 0 1.2rem 0;
+}
+
+.manifesto-quote {
+    font-weight: 700;
+    color: var(--azul-marino);
+    border-left: 4px solid var(--naranja-vibrante);
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (Tablets y Teléfonos)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+    }
+    .teams-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* MODIFICACIÓN: La cuadrícula de recursos se apila en tablets/móviles */
+    .recursos-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 0.8rem;
+        text-align: center;
+    }
+    .brand-subject {
+        display: block;
+        font-size: 0.8rem;
+    }
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================================================
+   ESTILOS PARA LAS PÁGINAS INDIVIDUALES DE EQUIPOS
+   ========================================================================== */
+
+.team-page-header {
+    background-color: var(--azul-marino);
+    color: var(--blanco-puro);
+    text-align: center;
+    padding: 3.5rem 5%;
+    border-bottom: 5px solid var(--verde-menta);
+}
+
+.team-page-header h1 {
+    font-size: 2.5rem;
+    color: var(--verde-menta);
+    margin-bottom: 0.5rem;
+}
+
+.team-project-title {
+    font-size: 1.1rem;
+    color: #d1e3e8;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.week-card {
+    background: var(--blanco-puro);
+    border-radius: 12px;
+    padding: 2.5rem;
+    margin-bottom: 3rem;
+    box-shadow: var(--sombra-suave);
+    border-top: 5px solid var(--naranja-vibrante);
+}
+
+.week-title {
+    color: var(--azul-marino);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #e1e8e8;
+    padding-bottom: 0.8rem;
+}
+
+.week-dates {
+    font-size: 1.1rem;
+    color: #666;
+    font-weight: normal;
+}
+
+.info-box {
+    background-color: rgba(37, 161, 142, 0.1);
+    border-left: 5px solid var(--verde-menta);
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 0 8px 8px 0;
+}
+
+.info-box h4 {
+    color: var(--azul-marino);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.content-section {
+    margin-bottom: 2rem;
+}
+
+.content-section h4 {
+    color: var(--azul-marino);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.task-list {
+    margin-left: 1.5rem;
+    color: var(--texto-oscuro);
+}
+
+.task-list li {
+    margin-bottom: 0.8rem;
+}
+
+.task-list ul {
+    margin-top: 0.5rem;
+    margin-left: 1.5rem;
+    list-style-type: circle;
+}
+
+.advice-box {
+    background-color: rgba(255, 107, 53, 0.1);
+    border-left: 5px solid var(--naranja-vibrante);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 0 8px 8px 0;
+}
+
+.advice-box h4 {
+    color: var(--naranja-vibrante);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.deliverable-box {
+    background-color: #f8f9fa;
+    border: 1px solid #e1e8e8;
+    border-left: 5px solid var(--azul-marino);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.deliverable-box h4 {
+    color: var(--azul-marino);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Contenedor para alinear los botones PDF al centro y darles espacio */
+.pdf-actions {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 3rem 0;
+    flex-wrap: wrap; /* Por si lo ven en celular, para que bajen en pila */
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 768px) {
+    .week-card {
+        padding: 1.5rem;
+    }
+    .team-page-header h1 {
+        font-size: 2rem;
+    }
+}
+
+/* ==========================================================================
+   SISTEMA DE TOGGLE (ACORDEÓN) PARA LAS SEMANAS
+   ========================================================================== */
+
+/* Hacemos que el título parezca un botón */
+.week-title {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: color 0.3s ease;
+    user-select: none; /* Evita que el texto se seleccione accidentalmente al hacer clic */
+}
+
+/* Efecto hover para invitar al clic */
+.week-title:hover {
+    color: var(--verde-menta);
+}
+
+/* El icono de + */
+.toggle-icon {
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--verde-menta);
+    transition: transform 0.3s ease, color 0.3s ease;
+    line-height: 1;
+}
+
+/* El contenedor de toda la información (Oculto por defecto) */
+.week-content {
+    display: none; 
+    margin-top: 1.5rem;
+    animation: fadeInToggle 0.4s ease;
+}
+
+/* CUANDO LA TARJETA ESTÁ ACTIVA (ABIERTA) */
+.week-card.activa .week-content {
+    display: block; /* Muestra el contenido */
+}
+
+.week-card.activa .toggle-icon {
+    transform: rotate(45deg); /* Gira el + para que parezca una x */
+    color: var(--naranja-vibrante); /* Cambia de color para indicar que se puede cerrar */
+}
+
+/* Animación suave al desplegar */
+@keyframes fadeInToggle {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

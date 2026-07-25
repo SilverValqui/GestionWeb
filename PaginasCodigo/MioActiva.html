@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CAMBIAR: Título de la pestaña en el navegador -->
+    <title>Equipo -- MioActiva | Gestión en Fisioterapia</title>
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <!-- NAVBAR / HEADER -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <span class="brand-school">Barnard</span>
+            <span class="brand-separator">|</span>
+            <span class="brand-subject">Administración y Gestión de los servicios de salud</span>
+        </div>
+        <nav class="nav-links">
+            <!-- BOTÓN DE INICIO: Regresa al Index.html -->
+            <a href="Index.html" class="nav-btn">Inicio</a>
+            <a href="recursos.html" class="nav-btn">Recursos</a>
+        </nav>
+    </header>
+
+    <!-- ENCABEZADO DEL EQUIPO -->
+    <section class="team-page-header">
+        <div class="team-header-container">
+            <!-- CAMBIAR: Nombre del equipo -->
+            <h1>Equipo MioActiva</h1>
+            <!-- CAMBIAR: Título del proyecto -->
+            <p class="team-project-title">Auditoría y Reestructuración de un Servicio de Fisioterapia en Crisis.</p>
+            <p><em><strong>Documento Base de Trabajo:</strong> Toda la información de partida para este proyecto proviene del DOSSIER DE CRISIS: Servicio de Medicina Física y Rehabilitación del Hospital Regional "San José".</em></p>
+        </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL (INSTRUCCIONES) -->
+    <main class="main-content">
+        
+        <!-- SEMANA 1 -->
+        <div class="week-card cerrada">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 1 <span class="week-dates">(Del 25 de Julio al 1 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Auditar el estado inicial de crisis del servicio "San José", diagnosticando las fugas financieras, los vicios logísticos de la recepción/atención y las faltas normativas en el expediente clínico, para diseñar un mapa de procesos eficiente y legalmente sustentado.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[3.1.1, 3.1.2, 3.1.3, 3.1.4, 4.5] Rediseño del Mapa de Procesos y Flujo de Atención:</strong>
+                            <ul>
+                                <li>Analizar el mapa de procesos defectuoso actual (recepción restringida de 8:00 a 10:00 hrs, registro manual en libreta, asignación informal de cubículos) y construir el Flujograma Corregido desde la interconsulta hasta el alta.</li>
+                                <li>Definir claramente los "clientes" del servicio, los "fines" asistenciales y el "producto" (altas terapéuticas efectivas).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[3.2.1, 3.2.3, 4.2, 4.3] Auditoría de Fugas Financieras e Insumos:</strong>
+                            <ul>
+                                <li>Diagnosticar el déficit operativo del 35% y la discrepancia entre lo recaudado $45,000 MXN y lo proyectado $110,000 MXN, proponiendo un mecanismo de control de ingresos inmediatos.</li>
+                                <li>Auditar la fuga masiva de insumos (gel de ultrasonido: 60 L consumidos vs. 20 L reales; 400 pares de electrodos sin registro; 50 rollos de Kinesiotape usados indebidamente en pacientes privados) y establecer un sistema de inventario logístico.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[4.1] Diagnóstico de Infraestructura y Tecnología Hospitalaria:</strong>
+                            <ul>
+                                <li>Evaluar el uso actual de los 8 cubículos de electroterapia, el gimnasio, los 2 tanques de hidroterapia y los 2 consultorios para eliminar la mano de obra ociosa y las filas de espera.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[4.4] Corrección de Estandarización de Datos de Salud (NOM-004-SSA3-2012):</strong>
+                            <ul>
+                                <li>Diseñar la estrategia para corregir el 80% de expedientes sin Consentimiento Informado y el 65% de notas de evolución apócrifas/incompletas.</li>
+                                <li>Crear el formato estandarizado de nota de evolución bajo la estructura oficial SOAP (Subjetivo, Objetivo, Análisis, Plan) con mediciones objetivas (EVA, Daniels, Goniometría).</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Corrección de Expedientes:</strong> Estudiar la NOM-004-SSA3-2012 (Expediente Clínico) y la NOM-017-PPO-2001 para estructurar notas bajo el formato SOAP y diseñar un formato de Consentimiento Informado válido en México.</li>
+                        <li><strong>Para Mapeo de Procesos:</strong> Investigar la metodología SIPOC (Suppliers, Inputs, Process, Outputs, Customers) para identificar dónde se rompe el flujo actual de atención.</li>
+                        <li><strong>Para la Auditoría Financiera:</strong> Revisar métodos de Conciliación e Inventario PEPS (Primeras Entradas, Primeras Salidas) para frenar la fuga del 60% en insumos de consumo.</li>
+                        <li><strong>Para Capacidad Instalada:</strong> Consultar la NOM-016-SSA3-2012 para calcular el rendimiento óptimo por cubículo de electroterapia e hidroterapia por hora.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 1 (Documento PDF)</h4>
+                    <ul class="task-list">
+                        <li><strong>Portada Oficial:</strong> Datos del hospital, equipo auditor y fecha.</li>
+                        <li><strong>Sección I - Dictamen de Auditoría Inicial:</strong> Diagnóstico de la crisis con matriz FODA detallada del Servicio "San José".</li>
+                        <li><strong>Sección II - Mapa de Procesos Comparativo:</strong> Diagrama de Flujo del Proceso Actual (Roto) vs. Diagrama de Flujo Propuesto (Optimizado).</li>
+                        <li><strong>Sección III - Plan de Contención Financiera y Logística:</strong> Tabla de auditoría de insumos (Gel, Electrodos, Kinesiotape) con las nuevas reglas de control y trazabilidad de ingresos.</li>
+                        <li><strong>Sección IV - Expediente Clínico de Rescate:</strong> Formato maquetado de Nota de Evolución SOAP (con escalas EVA/Daniels/Goniometría) y modelo de Consentimiento Informado.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEMANA 2 -->
+        <div class="week-card">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 2 <span class="week-dates">(Del 1 de Agosto al 8 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Reorganizar la plantilla de personal y su distribución por turnos para erradicar el diferimiento de 92 días de espera y las filas del turno vespertino, reestructurando las cargas de trabajo e insumos con sustento en la legislación laboral y fórmulas sanitarias.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[5.1, 5.2, 5.5] Reordenamiento de Plantilla y Distribución de Turnos:</strong>
+                            <ul>
+                                <li>Reorganizar las funciones de los 8 fisioterapeutas y 2 pasantes entre el turno matutino y vespertino para equilibrar la carga laboral, eliminar el 25% de ausentismo del turno mañana y erradicar las filas de 2 horas en la tarde.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[5.3, 5.4] Re-cálculo Matemático de Personal y Tiempo de Salud:</strong>
+                            <ul>
+                                <li>Aplicar la fórmula de cálculo de plantilla sanitaria en función de la demanda del hospital (180,000 habitantes) para reducir el diferimiento de citas de 92 días a un máximo de 10 días hábiles.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[5.5, 5.6] Estandarización de Tiempos de Atención y Control de Materiales:</strong>
+                            <ul>
+                                <li>Establecer la duración mínima obligatoria de atención por área (ejemplo: 45 min divididos entre evaluación, agentes físicos y gimnasio) para erradicar las "terapias express de 10 minutos".</li>
+                                <li>Diseñar la tabla de asignación mensual de insumos por fisioterapeuta con vales de salida personalizados para frenar la fuga del material.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Cálculo de Personal:</strong> Aplicar la fórmula sanitaria oficial:<br> <em>Fisioterapeutas necesarios = (Demanda anual de pacientes X tiempo promedio por terapia) / Jornada anual efectiva por terapeuta (hrs)</em></li>
+                        <li><strong>Para Control de Ausentismo:</strong> Consultar la Ley Federal del Trabajo (LFT) en México y el Reglamento Interior de Trabajo hospitalario respecto a las sanciones por faltas injustificadas y puntualidad.</li>
+                        <li><strong>Para Rendimiento de Insumos:</strong> Calcular la tasa de uso por paciente (ej. 20 ml de gel por sesión de ultrasonido) para fundamentar matemáticamente por qué 60 L al mes representa un robo/fuga.</li>
+                        <li><strong>Para la Redistribución de Turnos:</strong> Buscar modelos de Cuadrantes de Turnos Rotativos o Mixtos en el sector salud para optimizar los espacios ociosos.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 2 (Documento PDF + Excel)</h4>
+                    <ul class="task-list">
+                        <li><strong>Sección I - Memoria de Cálculo de Plantilla:</strong> Documentación matemática de la reducción del tiempo de espera de 92 días a 10 días.</li>
+                        <li><strong>Sección II - Propuesta de Reorganización de Personal:</strong> Tabla comparativa (Antes vs. Después) de la asignación de personal por turno y área (Electroterapia, Gimnasio, Hidroterapia, Consultorios).</li>
+                        <li><strong>Sección III - Malla Horaria y Cuadrante de Trabajo:</strong> Calendario mensual detallado de turnos, descansos y cobertura de pasantes.</li>
+                        <li><strong>Sección IV - Protocolo de Asignación e Inventario de Insumos:</strong> Formato de vales de almacén y tabla de consumo tope por fisioterapeuta.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEMANA 3 -->
+        <div class="week-card">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 3 <span class="week-dates">(Del 8 de Agosto al 15 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Implementar un sistema de control de calidad, evaluación del desempeño y supervisión clínica continua que elimine los eventos adversos (quemaduras), atienda las 48 quejas de los usuarios y asegure la transparencia en los cobros.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[6.1, 6.3] Tablero de Control de Calidad y Rescate:</strong>
+                            <ul>
+                                <li>Diseñar un Tablero de Mando (Dashboard con 5 KPIs) para medir: Reducción de quejas, Cero eventos adversos/quemaduras, % de apego al expediente clínico, % de permanencia en tratamiento (5 sesiones) y Recaudación real contra proyectada.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[6.2, 6.6] Cédula de Supervisión Clinica Directa:</strong>
+                            <ul>
+                                <li>Crear la Cédula de Evaluación Diaria para que el Jefe de Servicio supervisa en vivo la atención en cubículos, asegurando que el terapeuta no abandone al paciente durante la aplicación de compresas o diatermia.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[6.5] Protocolo de Blindaje de Cajas y Control de Almacén:</strong>
+                            <ul>
+                                <li>Diseñar el procedimiento de acceso al área: "Ningún paciente ingresa a cubículo sin el ticket oficial de tesorería del hospital", erradicando cobros informales "en efectivo".</li>
+                            </ul>
+                        </li>
+                        <li><strong>[6.4] Sistema de Gestión de Eventos Adversos y Cuasi-fallas:</strong>
+                            <ul>
+                                <li>Redactar el Protocolo de Prevención y Reporte Inmediato de Quemaduras por agentes térmicos/eléctricos, con listas de verificación de equipos antes de su uso.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Prevención de Eventos Adversos:</strong> Estudiar las Acciones Esenciales para la Seguridad del Paciente (AESP) emitidas por el Consejo de Salubridad General de México.</li>
+                        <li><strong>Para Supervisión del Desempeño:</strong> Investigar el modelo de Supervisión Capacitante en servicios de salud para diseñar rúbricas puntuales de evaluación del desempeño laboral.</li>
+                        <li><strong>Para Indicadores de Satisfacción:</strong> Revisar los formatos de encuestas de satisfacción de usuarios del sistema INDICAS de la Secretaría de Salud para mitigar las 48 quejas registradas.</li>
+                        <li><strong>Para Control de Cajas:</strong> Consultar manuales de Auditoría de Ingresos Propios y Cuotas de Recuperación en hospitales públicos/descentralizados.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 3 (Documento PDF)</h4>
+                    <ul class="task-list">
+                        <li><strong>Sección I - Tablero de Mando e Indicadores (Dashboard):</strong> Matriz visual de KPIs con metas, semáforos (Verde/Amarillo/Rojo) y responsables.</li>
+                        <li><strong>Sección II - Cédula de Supervisión Diaria en Cubículo:</strong> Lista de cotejo técnica para evaluar el desempeño asistencial del fisioterapeuta y prevenir el abandono del paciente.</li>
+                        <li><strong>Sección III - Manual de Procedimiento de Ingreso y Cobro:</strong> Protocolo paso a paso para el control de acceso con comprobante oficial de tesorería.</li>
+                        <li><strong>Sección IV - Protocolo de Seguridad y Manejo de Eventos Adversos:</strong> Guía de bioseguridad para el uso de diatermia, hidroterapia y compresas húmedo-calientes.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEMANA 4 -->
+        <div class="week-card">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 4 <span class="week-dates">(Del 15 de Agosto al 22 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Diseñar la estrategia de liderazgo para resolver el clima laboral tóxico, estructurar el plan de acreditación del servicio ante las autoridades de salud y blindar jurídicamente al hospital ante las demandas por quemaduras e irregularidades.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[7.1, 7.2, 7.3, 7.4] Plan de Intervención Directiva y Clima Laboral:</strong>
+                            <ul>
+                                <li>Diseñar la estrategia de resolución de conflictos para erradicar las malas prácticas, la falta de compromiso y la resistencia al cambio del equipo actual.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.1, 8.4, 8.5] Estandarización Clínica y Plan de Capacitación:</strong>
+                            <ul>
+                                <li>Elaborar 2 Guías de Práctica Clínica de Fisioterapia basadas en evidencia para las patologías más frecuentes del hospital.</li>
+                                <li>Crear el Plan Anual de Capacitación Obligatoria en: Dosificación Segura de Agentes Físicos y Llenado Normativo del Expediente Clínico.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.6] Plan de Acreditación Hospitalaria:</strong>
+                            <ul>
+                                <li>Elaborar la Lista de Comprobación para Acreditación del servicio, asegurando que cumpla con los estándares de calidad del Consejo de Salubridad General.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.7] Dictamen de Blindaje Legal y Gestión de Responsabilidades:</strong>
+                            <ul>
+                                <li>Redactar la postura del hospital frente a los 2 incidentes graves de quemaduras (evaluando la Responsabilidad Civil y Penal del fisioterapeuta tratante vs. la institución).</li>
+                                <li>Establecer el protocolo de deslinde de responsabilidad legal y el procedimiento para responder formalmente ante el Comité de Calidad.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Aspectos Legales de la Praxis:</strong> Estudiar los conceptos de Negligencia, Impericia e Imprudencia en la Ley General de Salud y el Código Penal Federal/Estatal aplicados al uso desatendido de equipo biomédico.</li>
+                        <li><strong>Para Acreditación Hospitalaria:</strong> Consultar los estándares del Modelo del Consejo de Salubridad General (CSG) para la Certificación de Hospitales de 2º Nivel.</li>
+                        <li><strong>Para Gestión del Cambio:</strong> Investigar el Modelo de Gestión del Cambio de Kurt Lewin (Descongelar - Mover - Recongelar) aplicado a equipos de salud conflictivos.</li>
+                        <li><strong>Para Guías de Práctica Clínica:</strong> Consultar el catálogo maestro de GPC del CENETEC para estructurar algoritmos de atención fisioterapéutica validados.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 4 (Documento PDF)</h4>
+                    <ul class="task-list">
+                        <li><strong>Sección I - Plan Estratégico de Liderazgo y Mediación:</strong> Protocolo de manejo de conductas no deseadas, ausentismo y motivación del personal.</li>
+                        <li><strong>Sección II - Guías de Manejo Clínico y Plan de Educación:</strong> 2 Guías Clínicas maquetadas + Programa de Cursos Obligatorios con calendario y temario.</li>
+                        <li><strong>Sección III - Checklist de Acreditación del Servicio:</strong> Cédula de verificación de cumplimiento de estándares de calidad hospitalaria.</li>
+                        <li><strong>Sección IV - Dictamen de Blindaje Jurídico y Respuesta a Quejas:</strong> Protocolo legal de actuación ante quemaduras/negligencia y formato oficial de respuesta para el Comité de Calidad.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN DE BOTONES PDF (DESCARGAS) -->
+        <div class="pdf-actions">
+            <!-- CAMBIAR: En el atributo href="" debes poner la ruta de tu archivo PDF. Por ejemplo: "../PDFs/Formato2.pdf" -->
+            <a href="../PDFs/MioActiva.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf">Descargar Documento en PDF</a>
+            <a href="../PDFs/DOSSIER DE CRISIS-MioActiva.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf">Descargar Dossier en PDF</a>
+        </div>
+    </main>
+
+    <!-- FOOTER (Idéntico al Index) -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Barnard</h4>
+                <p class="small-text">Licenciatura en Fisioterapia</p>
+                <p class="small-text">Formando líderes en salud física y gestión institucional.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Asignatura</h4>
+                <p class="small-text">Administración y Gestión de Servicios de Salud</p>
+                <p class="small-text">Noveno Cuatrimestre</p>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <p class="small-text">¿Dudas con tu proyecto? Consulta en horario de clase o pregunta a traves del grupo de Whats App</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Escuela Barnard - Portal Académico de Fisioterapia</p>
+        </div>
+    </footer>
+
+    <script src="Script.js"></script>
+</body>
+</html>

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CAMBIAR: Título de la pestaña en el navegador -->
+    <title>Equipo – FisioRiders | Gestión en Fisioterapia</title>
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+    <!-- NAVBAR / HEADER -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <span class="brand-school">Barnard</span>
+            <span class="brand-separator">|</span>
+            <span class="brand-subject">Administración y Gestión de los servicios de salud</span>
+        </div>
+        <nav class="nav-links">
+            <!-- BOTÓN DE INICIO: Regresa al Index.html -->
+            <a href="Index.html" class="nav-btn">Inicio</a>
+            <a href="recursos.html" class="nav-btn">Recursos</a>
+        </nav>
+    </header>
+
+    <!-- ENCABEZADO DEL EQUIPO -->
+    <section class="team-page-header">
+        <div class="team-header-container">
+            <!-- CAMBIAR: Nombre del equipo -->
+            <h1>Equipo FisioRiders</h1>
+            <!-- CAMBIAR: Título del proyecto -->
+            <p class="team-project-title">Servicio Hospitalario Extramuros: Fisioterapia Domiciliaria y Tele-rehabilitación Integrada a Red Hospitalaria</p>
+        </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL (INSTRUCCIONES) -->
+    <main class="main-content">
+        
+        <!-- SEMANA 1 -->
+        <div class="week-card cerrada">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 1 <span class="week-dates">(Del 25 de Julio al 1 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Justificar económicamente el modelo extramuros mediante indicadores de Economía de la Salud (ahorro por días-cama), maquetar la plataforma tecnológica para tele-fisioterapia y diseñar la logística del flujo del paciente conforme a la regulación de expedientes electrónicos y telemedicina.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[3.1, 3.1.1, 3.1.2, 3.1.3, 3.1.4] Definición del Modelo Extramuros y Cadena de Valor:</strong>
+                            <ul>
+                                <li>Redactar la Misión, Visión y Objetivos del Servicio Extramuros.</li>
+                                <li>Caracterizar al "cliente extramuros" (pacientes post-quirúrgicos con alta hospitalaria temprana, adultos mayores con movilidad reducida, pacientes crónicos).</li>
+                                <li>Diseñar el Diagrama de Flujo del Proceso: desde la solicitud de egreso/interconsulta en el hospital hasta la primera visita en casa o consulta por pantalla.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[3.2, 3.2.1, 3.2.2] Economía de la Salud y Justificación Financiera:</strong>
+                            <ul>
+                                <li>Realizar un Análisis de Reducción de Costos demostrando el ahorro que le genera al hospital liberar una "camas-día" mediante la rehabilitación en casa (Comparativa: Costo de día-cama ocupada vs. Costo de visita domiciliaria).</li>
+                                <li>Elaborar la Corrida Financiera de arranque (inversión en vehículos/unidades móviles, licencias de software, kits portátiles) y calcular el Punto de Equilibrio de servicios mensuales.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[3.3, 4.5] Desarrollo Empresarial e Integración Hospitalaria:</strong>
+                            <ul>
+                                <li>Establecer el modelo de coordinación administrativa entre el hospital central (remitente) y la unidad extramuros (operadora).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[4.1, 4.3] Selección Tecnológica y Logística de Rutas:</strong>
+                            <ul>
+                                <li>Seleccionar la plataforma o software de Tele-fisioterapia (videollamadas e-Health encriptadas, apps de seguimiento de ejercicios, sensores usables/wearables si aplica).</li>
+                                <li>Diseñar la logística de transportación y distribución geográfica de los terapeutas móviles.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[4.4] Estandarización de Datos de Salud Digitales:</strong>
+                            <ul>
+                                <li>Diseñar el formato de Expediente Clínico Electrónico adaptable a dispositivos móviles (tablets/smartphones) bajo la NOM-004-SSA3-2012 y la NOM-024-SSA3-2012.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Análisis de Economía de la Salud:</strong> Investigar el costo promedio de un "Día-Cama Ocupada" en hospitales de 2° y 3er nivel en México (datos de Secretaría de Salud o IMSS) y comparar este costo contra la tarifa de una visita domiciliaria.</li>
+                        <li><strong>Para Telemedicina y Regulación:</strong> Consultar la CENETEC (Lineamientos para la práctica de la Telesalud en México) e investigar los requerimientos de la NOM-024-SSA3-2012 para garantizar la seguridad en la transmisión de datos del paciente.</li>
+                        <li><strong>Para Logística de Rutas:</strong> Buscar conceptos de Optimización de Rutas de Última Milla y herramientas de geolocalización o software de gestión de flotillas/servicios en campo (Field Service Management).</li>
+                        <li><strong>Para la Corrida Financiera:</strong> Utilizar la fórmula del Punto de Equilibrio adaptada a servicios móviles.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 1 (Documento PDF)</h4>
+                    <ul class="task-list">
+                        <li><strong>Portada Oficial:</strong> Nombre del proyecto extramuros, integrantes y fecha.</li>
+                        <li><strong>Sección I - Modelo de Atención y Flujograma Integrado:</strong> Misión, Visión, Fines y Diagrama de Flujo (Hospital Central → Unidad Extramuros → Domicilio/Tele-rehabilitación).</li>
+                        <li><strong>Sección II - Estudio de Economía de la Salud:</strong> Análisis comparativo de costos (Día-Cama vs. Atención Domiciliaria) y corrida financiera con Punto de Equilibrio.</li>
+                        <li><strong>Sección III - Arquitectura Digital de Tele-fisioterapia:</strong> Ficha técnica de la plataforma digital seleccionada, requerimientos de conectividad y logística de software.</li>
+                        <li><strong>Sección IV - Plantilla de Expediente Clínico Electrónico Móvil:</strong> Formato maquetado de la nota de valoración a distancia/en domicilio ajustada a la NOM-024.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEMANA 2 -->
+        <div class="week-card">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 2 <span class="week-dates">(Del 1 de Agosto al 8 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Determinar la plantilla de fisioterapeutas itinerantes ajustando las fórmulas de cálculo sanitario por tiempos de traslado urbano, organizar la distribución geográfica por cuadrantes y calcular el presupuesto de insumos/equipos portátiles.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[5.1, 5.2] Selección, Provisión y Perfil del Personal Itinerante:</strong>
+                            <ul>
+                                <li>Elaborar los Profesiogramas para el Fisioterapeuta de Campo (itinerante), el Fisioterapeuta de Tele-rehabilitación (monitor remoto) y el Coordinador Logístico de Rutas.</li>
+                                <li>Establecer criterios de selección (licencia de conducir vigente, competencias en toma de decisiones autónomas, manejo de tecnologías).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[5.3, 5.5] Metodologías de Trabajo y Organización Laboral por Zonas:</strong>
+                            <ul>
+                                <li>Diseñar la distribución del territorio de atención por Cuadrantes Geográficos para minimizar tiempos muertos en tráfico.</li>
+                                <li>Organizar la jornada laboral bajo modalidad mixta (bloque de visitas presenciales por la mañana + bloque de tele-rehabilitación por la tarde).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[5.4] Cálculo de Plantilla Itinerante y Tiempos de Salud Ajustados:</strong>
+                            <ul>
+                                <li>Aplicar la fórmula de cálculo de personal introduciendo la variable de Tiempo Promedio de Traslado (TPT) entre domicilios.</li>
+                                <li>Definir la capacidad máxima real de visitas por terapeuta por turno (ejemplo: 4 a 5 visitas de 50 min + traslados).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[5.6] Cálculo de Recursos Materiales y Kits Portátiles:</strong>
+                            <ul>
+                                <li>Diseñar y presupuestar el "Maletín Oficial de Fisioterapia Domiciliaria" (equipo portátil de electroterapia/ultrasonido, bandas elásticas, oxímetro, baumanómetro, agentes térmicos portátiles, material de bioseguridad).</li>
+                                <li>Establecer la tabla de reabastecimiento semanal de insumos en el hospital central.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Cálculo de Personal con Traslados:</strong> Aplicar la fórmula modificada de personal itinerante considerando consultas requeridas, tiempos de sesión, tiempo de traslado y jornada laboral efectiva.</li>
+                        <li><strong>Para Zonificación Urbana:</strong> Investigar el uso de aplicaciones de mapas de calor o herramientas como Google My Maps / QGIS para segmentar la ciudad en sectores y asignar terapeutas fijos.</li>
+                        <li><strong>Para Equipamiento Portátil:</strong> Buscar en catálogos de proveedores médicos dispositivos de agentes físicos que cuenten con registros COFEPRIS para uso portátil/batería recargable.</li>
+                        <li><strong>Para la Ley Laboral en Campo:</strong> Consultar la Ley Federal del Trabajo respecto a las obligaciones del patrón para trabajadores itinerantes (viáticos, gasolina, mantenimiento de vehículo, seguro de accidentes).</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 2 (Documento PDF + Excel)</h4>
+                    <ul class="task-list">
+                        <li><strong>Sección I - Profesiogramas Itinerantes y Digitales:</strong> Fichas de descripción de puesto adaptadas al trabajo sin supervisión presencial directa.</li>
+                        <li><strong>Sección II - Memoria del Cálculo de Plantilla:</strong> Desarrollo matemático de la dotación de personal incorporando tiempos de tráfico y duración de la sesión.</li>
+                        <li><strong>Sección III - Plan de Zonificación y Malla Horaria:</strong> Mapa con la división territorial por zonas y calendario semanal de rutas/tele-consultas.</li>
+                        <li><strong>Sección IV - Presupuesto del Maletín Portátil y Stock (Excel):</strong> Desglose detallado de equipo portátil, herramientas e insumos de consumo por unidad móvil.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEMANA 3 -->
+        <div class="week-card">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 3 <span class="week-dates">(Del 8 de Agosto al 15 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Implementar mecanismos de supervisión remota y trazabilidad vía GPS, diseñar indicadores de calidad enfocados en la adherencia y seguridad del paciente en el hogar, y estructurar el control de inventarios descentralizados.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[6.1, 6.3] Tablero de Control de Operaciones Extramuros (KPIs):</strong>
+                            <ul>
+                                <li>Diseñar un Tablero de Mando con 4 indicadores clave: % de Puntualidad y Cumplimiento de Visitas, Tasa de Adherencia en Tele-rehabilitación, Índice de Reingreso Hospitalario del paciente extramuros y Costo Promedio por Atención Domiciliaria.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[6.2, 6.6] Supervisión Remota y Evaluación del Desempeño:</strong>
+                            <ul>
+                                <li>Diseñar el sistema de confirmación de visitas en tiempo real (check-in/check-out digital mediante geolocalización GPS en la app o firma digital del paciente en tablet).</li>
+                                <li>Crear la Cédula de Evaluación del Desempeño en Campo (auditoría sorpresa periódica por parte del coordinador logístico).</li>
+                            </ul>
+                        </li>
+                        <li><strong>[6.5] Control de Inventario Itinerante y Descentralizado:</strong>
+                            <ul>
+                                <li>Diseñar la bitácora de control de stock para los maletines portátiles: vales de entrada/salida de insumos del hospital central y protocolo para evitar extravíos o robos de equipo en campo.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[3.2.3] Auditoría de Tele-expedientes Clínicos:</strong>
+                            <ul>
+                                <li>Establecer el procedimiento de auditoría semanal para verificar que las notas de evolución redactadas en tablet cumplan en tiempo y forma con la calidad requerida.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Control Remoto y GPS:</strong> Investigar el funcionamiento de plataformas de registro con sellado de tiempo y coordenadas geográficas (Geofencing) para validar las visitas domiciliarias.</li>
+                        <li><strong>Para Métricas de Adherencia:</strong> Consultar el test de Morisky-Green o la escala de adherencia al tratamiento de la OMS adaptados a programas de ejercicio en casa.</li>
+                        <li><strong>Para Seguridad en el Hogar:</strong> Buscar la lista de verificación de "Entorno Seguro en Casa" (Home Safety Checklist) para identificar riesgos de caídas o deficiencias eléctricas antes de conectar aparatos.</li>
+                        <li><strong>Para Control de Inventario Movible:</strong> Investigar el uso de códigos QR o etiquetas RFID para inventariar y rastrear los maletines e insumos asignados a cada profesional.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 3 (Documento PDF)</h4>
+                    <ul class="task-list">
+                        <li><strong>Sección I - Tablero de Control Operativo (Dashboard Extramuros):</strong> Indicadores de eficiencia logística, adherencia clínica y costos.</li>
+                        <li><strong>Sección II - Protocolo de Supervisión Remota y Check-In:</strong> Manual de procedimiento para el registro por geolocalización y Cédula de Auditoría en campo.</li>
+                        <li><strong>Sección III - Sistema de Control de Inventario Itinerante:</strong> Formatos de resguardo de equipo portátil, bitácoras de insumos y política de reposición.</li>
+                        <li><strong>Sección IV - Plan de Auditoría de Tele-expedientes:</strong> Procedimiento para la revisión a distancia de las notas clínicas capturadas en móvil.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEMANA 4 -->
+        <div class="week-card">
+            <h2 class="week-title" onclick="toggleWeek(this)">
+                <div>SEMANA 4 <span class="week-dates">(Del 15 de Agosto al 22 de Agosto)</span></div>
+                <span class="toggle-icon">+</span>
+            </h2>
+            
+            <div class="week-content">
+                <div class="info-box">
+                    <h4>🎯 Objetivo semanal</h4>
+                    <p>Desarrollar el protocolo de bioseguridad y prevención de riesgos para el personal en campo, estructurar el marco legal de la tele-rehabilitación y atención domiciliaria, e integrar los programas de educación continua y promoción de la salud a distancia.</p>
+                </div>
+
+                <div class="content-section">
+                    <h4>📝 Tareas detalladas</h4>
+                    <ul class="task-list">
+                        <li><strong>[7.1, 7.2, 7.3, 7.4, 7.5] Liderazgo Distribuido y Autonomía Profesional:</strong>
+                            <ul>
+                                <li>Definir la estrategia de liderazgo para coordinar a un equipo disperso geográficamente, promoviendo la motivación, la autonomía responsable y la resolución rápida de incidencias en campo.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.1] Guías de Manejo Clínico para el Hogar y Pantalla:</strong>
+                            <ul>
+                                <li>Diseñar 2 Guías de Práctica Clínica adaptadas: 1 para el Manejo Fisioterapéutico Domiciliario en el Paciente Post-Operatorio y 1 para Prescripción de Ejercicio Terapéutico por Tele-rehabilitación.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.2, 8.3] Bioseguridad y Riesgos Ocupacionales en Extramuros:</strong>
+                            <ul>
+                                <li>Elaborar el Plan de Salud Ocupacional para el Fisioterapeuta Itinerante: prevención de riesgos ergonómicos al tratar pacientes en camas no hospitalarias, prevención de riesgos viales y protocolo de seguridad personal ante zonas de alto riesgo urbano.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.4, 8.5] Educación Continua y Promoción de la Salud a Distancia:</strong>
+                            <ul>
+                                <li>Diseñar el programa de capacitación en competencias digitales y seguridad vial para el personal.</li>
+                                <li>Elaborar el Catálogo de Material Didáctico/Infografías digitales de Promoción de la Salud para los familiares y cuidadores primarios.</li>
+                            </ul>
+                        </li>
+                        <li><strong>[8.7] Consentimientos Informados Específicos y Matriz Legal:</strong>
+                            <ul>
+                                <li>Elaborar el Consentimiento Informado Especial para Atención Domiciliaria (incluyendo cláusula de deslinde por condiciones físicas de la vivienda) y el Consentimiento Informado para Tele-fisioterapia.</li>
+                                <li>Construir la Matriz de Responsabilidad Civil/Penal ante incidentes fuera de la infraestructura del hospital.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="advice-box">
+                    <h4>💡 Consejos para el alumno</h4>
+                    <ul class="task-list">
+                        <li><strong>Para Aspectos Legales en Telemedicina:</strong> Estudiar la regulación sobre la protección de datos personales (LFPDPPP / LGPDPPSO) en el manejo de imágenes y videos de pacientes durante tele-consultas.</li>
+                        <li><strong>Para Riesgos Ocupacionales en Campo:</strong> Consultar la NOM-036-1-STPS-2018 (Factores de riesgo ergonómico - Manejo manual de cargas) para diseñar la mecánica corporal en camas de hogar.</li>
+                        <li><strong>Para Bioseguridad Domiciliaria:</strong> Estudiar los protocolos de manejo de RPBI (NOM-087-SEMARNAT-SSA1-2002) aplicados a la recolección de punzocortantes en casa del paciente.</li>
+                        <li><strong>Para Formatos de Consentimiento:</strong> Revisar las recomendaciones de la CONAMED para la elaboración de consentimientos informados en entornos no controlados por la institución.</li>
+                    </ul>
+                </div>
+
+                <div class="deliverable-box">
+                    <h4>📥 Entregable Semanal 4 (Documento PDF)</h4>
+                    <ul class="task-list">
+                        <li><strong>Sección I - Plan de Liderazgo y Protocolo de Incidencias en Campo:</strong> Estrategia de comunicación remota y resolución de imprevistos viales o de seguridad.</li>
+                        <li><strong>Sección II - Guías Clínicas Domiciliarias y Tele-rehabilitación:</strong> 2 Guías adaptadas con algoritmos de tratamiento para entornos del hogar y consulta por pantalla.</li>
+                        <li><strong>Sección III - Manual de Bioseguridad y Ergonomía Itinerante:</strong> Medidas de protección para el terapeuta (manejo de cargas en casa, seguridad vial, manejo de RPBI portátil).</li>
+                        <li><strong>Sección IV - Blindaje Legal Extramuros:</strong> Consentimientos Informados (Domicilio + Telemedicina), Matriz de Responsabilidad Civil y Paquete de Educación al Cuidador.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN DE BOTONES PDF (DESCARGAS) -->
+        <div class="pdf-actions">
+            <!-- CAMBIAR: En el atributo href="" debes poner la ruta de tu archivo PDF correspondiente -->
+            <a href="../PDFs/FisioRiders.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf">Descargar Documento en PDF</a>
+        </div>
+    </main>
+
+    <!-- FOOTER (Idéntico al Index) -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Barnard</h4>
+                <p class="small-text">Licenciatura en Fisioterapia</p>
+                <p class="small-text">Formando líderes en salud física y gestión institucional.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Asignatura</h4>
+                <p class="small-text">Administración y Gestión de Servicios de Salud</p>
+                <p class="small-text">Noveno Cuatrimestre</p>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <p class="small-text">¿Dudas con tu proyecto? Consulta en horario de clase o pregunta a través del grupo de WhatsApp</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Escuela Barnard - Portal Académico de Fisioterapia</p>
+        </div>
+    </footer>
+
+    <script src="Script.js"></script>
+</body>
+</html>
